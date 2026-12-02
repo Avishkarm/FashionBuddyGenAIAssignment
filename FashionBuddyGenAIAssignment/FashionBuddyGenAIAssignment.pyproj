@@ -30,9 +30,11 @@
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Embeddings\" />
+    <Folder Include="Configurations\" />
     <Folder Include="scripts\" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Configurations\.env" />
     <Content Include="README.md" />
   </ItemGroup>
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
