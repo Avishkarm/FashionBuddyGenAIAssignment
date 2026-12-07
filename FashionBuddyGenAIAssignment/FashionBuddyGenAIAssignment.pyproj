@@ -21,17 +21,20 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Configurations\vectordbconn.py" />
+    <Compile Include="dbscripts\GetSimilarProducts.py" />
+    <Compile Include="Embeddings\SemanticEmbeddings..py" />
     <Compile Include="Embeddings\Embeddings.py" />
     <Compile Include="FashionBuddyGenAIAssignment.py" />
-    <Compile Include="scripts\create_collection.py" />
-    <Compile Include="scripts\embeddings.py" />
-    <Compile Include="scripts\generate_catalog.py" />
-    <Compile Include="scripts\generate_collection.py" />
+    <Compile Include="dbscripts\create_collection.py" />
+    <Compile Include="dbscripts\embeddings.py" />
+    <Compile Include="dbscripts\generate_catalog.py" />
+    <Compile Include="dbscripts\generate_collection.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Embeddings\" />
     <Folder Include="Configurations\" />
-    <Folder Include="scripts\" />
+    <Folder Include="dbscripts\" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Configurations\.env" />
