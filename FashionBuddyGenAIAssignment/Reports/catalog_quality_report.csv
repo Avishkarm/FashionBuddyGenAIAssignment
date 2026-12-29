@@ -1,0 +1,21 @@
+stage,check,severity,status,failed_records
+Catalog,Missing product_id,error,PASSED,0
+Catalog,Missing name,error,PASSED,0
+Catalog,Missing category,error,PASSED,0
+Catalog,Missing brand,error,PASSED,0
+Catalog,Missing description,error,PASSED,0
+Catalog,Missing price,error,PASSED,0
+Catalog,Missing image_url,error,PASSED,0
+Catalog,Missing product_url,error,PASSED,0
+Catalog,Price is a valid number,error,PASSED,0
+Catalog,Duplicate product_id,error,PASSED,0
+Catalog,Valid image_url,error,PASSED,0
+Catalog,Valid product_url,error,PASSED,0
+Rules,Product ID looks like P00001,error,PASSED,0
+Rules,Category is in the allowed list,error,PASSED,0
+Rules,Price is between 5 and 500,warning,PASSED,0
+Rules,Name contains the brand,warning,PASSED,0
+Rules,Description mentions the category,warning,PASSED,0
+Rules,Description has 20+ characters,warning,PASSED,0
+Rules,URLs contain the product ID,warning,PASSED,0
+Rules,Product name is unique,warning,WARNING,38

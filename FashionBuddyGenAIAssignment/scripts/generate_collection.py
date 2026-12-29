@@ -5,7 +5,10 @@ from astrapy import DataAPIClient
 from astrapy.info import CollectionDefinition
 
 from llama_index.embeddings.huggingface import HuggingFaceEmbedding
+from dotenv import load_dotenv
+import os
 
+load_dotenv()
 # -----------------------------------------------------
 # CONFIGURATION
 # -----------------------------------------------------

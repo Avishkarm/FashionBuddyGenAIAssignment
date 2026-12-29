@@ -1,0 +1,4 @@
+# Airflow itself is installed by week3.sh, with its official constraints file.
+astrapy>=2.3,<3
+python-dotenv
+sentence-transformers>=5

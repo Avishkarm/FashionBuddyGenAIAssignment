@@ -1,0 +1,14 @@
+Validation_Check,Status,Failed_Records,Details
+Mandatory Columns,PASSED,0,All mandatory columns are present.
+Missing Values - product_id,PASSED,0,0 missing values in product_id.
+Missing Values - product_name,PASSED,0,0 missing values in product_name.
+Missing Values - category,PASSED,0,0 missing values in category.
+Missing Values - price,PASSED,0,0 missing values in price.
+Missing Values - description,PASSED,0,0 missing values in description.
+Missing Values - product_url,PASSED,0,0 missing values in product_url.
+Data Type - price,PASSED,0,0 invalid numeric values in price.
+Data Type - product_name,PASSED,0,0 invalid text values in product_name.
+Data Type - category,PASSED,0,0 invalid text values in category.
+Data Type - description,PASSED,0,0 invalid text values in description.
+Duplicate Product IDs,PASSED,0,0 rows have duplicate product IDs.
+URL Validation,PASSED,0,0 invalid product URLs.

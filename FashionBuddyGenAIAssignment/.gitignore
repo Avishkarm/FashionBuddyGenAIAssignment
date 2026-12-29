@@ -1,0 +1,4 @@
+.env
+data/staging/
+data/search_logs.db
+__pycache__/
